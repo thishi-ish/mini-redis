@@ -1,0 +1,6 @@
+target/
+appendonly.aof
+.idea/
+*.iml
+.vscode/
+.DS_Store
